@@ -98,6 +98,9 @@ footer {
   background-color: var(--red);
   margin: 0;
 }
+footer p {
+  color: var(--white);
+}
 
 #footerBody{
   justify-content: center;
@@ -122,13 +125,7 @@ footer {
   margin: 0 10%;
 }
 
-.blueText {
-  color: var(--blue);
-}
 
-.redText {
-  color: var(--red);
-}
 
 .lightText {
   font-weight: 200;
