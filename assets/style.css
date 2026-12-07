@@ -61,6 +61,7 @@ section {
 }
 #navBar > a {
   color: var(--white);
+  font-size:0.8rem;
 }
 #navBar>a:hover {
   color: var(--yellow);
