@@ -8,3 +8,5 @@
 <a class="btn" href="./index.html?page=page_three">Open Source and Scandinavian Studies</a>
 <a class="btn" href="./index.html?page=page_four">AI Scams: Spoofing in Denmark</a>
 <p><b>Each text has its own source list of materials that I worked with. Happy reading!</p></b>
+<img src="https://i.redd.it/jbcj0uqbihg41.jpg">
+<p><i>POV: Me creating a page for a Digital Technologies in Humanities final exam hoping Stephan is going to like it </i></p>
