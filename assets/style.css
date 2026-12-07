@@ -43,8 +43,9 @@ section {
 #navBar {
   justify-content: space-between;
   background-color: var(--red);
-  width: 100%;
-}
+   margin: 0;
+  padding: 0 10%;
+};
 
 #navBar>a {
   align-self: center;
