@@ -7,16 +7,21 @@
 
 ### Who and what is involved?
 <p>Spoofing is widely reported crime in Denmark. Many Danes have received calls from alleged customer service representatives of international companies such as PayPal or Apple, claiming that suspicious activity had been detected on their account. In an effort to protect the money at risk, the recipients disclosed their login credentials and subsequently lost their finances. According to Danish police, spoofing cases in Denmark tripled between years 2022 and 2024, with 7728 reported cases in latter year.</p>
+
 <p>Phone spoofing scams involve</p>
-- Private individuals
-- Businesses of all sizes, from local to international
-- Public figures such as politicians, CEOs, specialists in various fields.
+<ul>
+<li>Private individuals</li>
+<li>Businesses of all sizes, from local to international</li>
+<li>Public figures such as politicians, CEOs, specialists in various fields.</li>
+</ul>
 
 <p>They typically use following technologies:</p>
-- Phone calls
-- Voice over IP or different kind of technology that allow the caller ID to be forged
-- Social media and the internet as sources of voice samples
-- AI models based on generative adversarial networks (GANs), which analyse the vocal characteristics of a sample and generate new speech
+<ul>
+<li>Phone calls</li>
+<li>Voice over IP or different kind of technology that allow the caller ID to be forged</li>
+<li>Social media and the internet as sources of voice samples</li>
+<li>AI models based on generative adversarial networks (GANs), which analyse the vocal characteristics of a sample and generate new speech</li>
+</ul>
 
 <p>Scammers first acquire source material from which the voice can be imitated. Given the large amount of publicly available data, such as podcasts, interviews or even videos on social media, and the general tendency to overshare online, finding suitable material is not much of a challenge. The material is then fed into an AI model powered by GAN. Such technology can break the material down into individual metrics, such as pitch, accent and intonation, and recompose them into new speech based on a given script. The resulting voice clone can then be used to defraud a wide variety of victims. Once trust has been established through a highly convincing voice, scammers can gain access to a great deal, from business credentials and government funds to the savings of private individuals, who hand them over under false pretences, believing they are speaking to their boss or a loved one. It goes without saying that in Denmark these calls need to be in Danish to seem trustworthy. That is though no obstacle for AI models like Microsoft’s WALL-E or Meta’s Voicebox, that can generate imitated voice in many world languages, including Danish. </p>
 
