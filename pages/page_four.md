@@ -34,5 +34,13 @@
 
 ## References
 
-- <a href=https://www.raa.se/museer/digital-omstallning-pa-museiomradet/k-samsok-en-digital-dataformedlingstjanst-for-kulturarv/> "‘K-samsök – en digital dataförmedlingstjänst för kulturarv’</a>. 30 September 2026. 
+<ul>
+<li><a href=https://www.dr.dk/nyheder/indland/doner-din-stemme-forskellige-dialekter-skal-hjaelpe-med-traene-ai> "Doner din stemme: Forskellige dialekter skal hjælpe med træne AI"</a>, DR, 21st December 2024.</li>
+<li><a href=https://www.dr.dk/nyheder/viden/teknologi/nyt-ai-vaerktoej-kan-genskabe-din-stemme-med-faa-klik-jeg-frygter-virkelig>"Nyt AI Værktøj kan genskabe din stemme med få klik"</a>, DR, 31st August 2023.</li>
+<li><a href=https://samsik.dk/artikler/2026/11/nye-nationale-raad-til-borgere-mod-digital-svindel/>"Nye nationale råd til borgere mod digital svindel"</a>, Styrelsen for Samfundssikkerhed, 23rd November 2026.</li>
+<li><a href=https://www.mcafee.com/learn/a-guide-to-deepfake-scams-and-ai-voice-spoofing/>"A Guide to Deepfake Scams and AI Voice Spoofing"</a>, McAfee.</li>
+<li><a href=https://nyheder.tv2.dk/krimi/2025-09-02-it-specialist-optog-svindelopkald-hoer-det-her>"IT Specialist optog svindelopkald: Hør det her"</a>, TV2 Nyheder, 2nd September 2025.</li>
+<li><a href=https://www.aix.aau.dk>AI:X Labs</a>, Aalborg University.</li>
+</ul>
+
 
