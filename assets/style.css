@@ -43,6 +43,7 @@ section {
 #navBar {
   justify-content: space-between;
   background-color: var(--red);
+  width: 100%;
 }
 
 #navBar>a {
@@ -55,13 +56,18 @@ section {
   margin-left: 20px;
   transition: ease-in-out, 0.3s;
 }
-
+#navBar > a {
+  color: var(--white);
+}
 #navBar>a:hover {
-  color: var(--green);
+  color: var(--yellow);
   cursor: pointer;
 }
+.navLink {
+  color: var(--white);
+}
 .navLink:hover {
-  color: var(--blue);
+  color: var(--yellow);
   cursor: pointer;
 }
 
