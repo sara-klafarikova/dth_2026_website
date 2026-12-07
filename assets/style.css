@@ -68,7 +68,7 @@ section {
 }
 .navLink {
   color: var(--white);
-  font-size:0.8rem;
+  font-size: 1.0rem;
 }
 .navLink:hover {
   color: var(--yellow);
