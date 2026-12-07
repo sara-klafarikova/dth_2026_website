@@ -42,7 +42,7 @@ section {
 /* navigation bar */
 #navBar {
   justify-content: space-between;
-  align-items: center
+  align-items: center;
   background-color: var(--red);
   margin: 0;
   padding: 10px 10%;
