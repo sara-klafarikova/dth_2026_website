@@ -1,6 +1,7 @@
 <h1>Digital Technologies in Humanities, 2026</h1>
 <h1>Final Assignment Portfolio</h1>
-<h2>Klára Šafaříková</h2>
+<div style="text-align: center;"><h2>Klára Šafaříková</h2>
+</div>
 <h3>Welcome to my final portfolio for this course!</h3>
 <p>The following buttons will take you my essays on various topics connected to digital technologies and digital society.</p>
 <div style="text-align: center;">
