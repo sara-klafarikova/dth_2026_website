@@ -4,4 +4,7 @@
 <h3>Welcome to my final portfolio for this course!</h3>
 <p>The following buttons will take you my essays on various topics connected to digital technologies and digital society.</p>
 <a class="btn" href="./index.html?page=page_one">Open Source: About and Advantages</a>
+<a class="btn" href="./index.html?page=page_two">Open Source: Disadvantages</a>
+<a class="btn" href="./index.html?page=page_three">Open Source and Scandinavian Studies</a>
+<a class="btn" href="./index.html?page=page_four">AI Scams: Spoofing in Denmark</a>
 <p><b>Each text has its own source list of materials that I worked with. Happy reading!</p></b>
