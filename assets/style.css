@@ -145,6 +145,9 @@ footer p {
 /* markdown content */
 
 /* markdown cannot add classes, so the first paragraph after a headline gets the light style this way */
+main {
+  font-size: 1.15rem;
+}
 main h2 + p {
   font-weight: 200;
 }
