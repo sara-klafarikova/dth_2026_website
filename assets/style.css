@@ -1,6 +1,6 @@
 /* root setup */
 
-/* here we import the Lexend font from Google fonts. You can browse other fonts at https://fonts.google.com/*/;
+/* here we import the Lexend font from Google fonts. You can browse other fonts at https://fonts.google.com/*/
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
 
 /* here we set up project specific variables - this way we can keep the style consistent across all pages and elements. You can also create variable names for specific fonts and other elements */
@@ -13,7 +13,7 @@
   --purple: #ceaeea;
   --red: #6b0612;
   --yellow: #fddd0d;
-  --projectFont: Cormorant-Garamond, Arial, sans-serif;
+  --projectFont: "Cormorant Garamond", Arial, sans-serif;
 }
 
 /* individual element styles */
