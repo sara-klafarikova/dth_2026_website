@@ -95,7 +95,7 @@ h2 {
 /* footer */
 
 footer {
-  background-color: var(--light-blue);
+  background-color: var(--red);
   margin: 0;
 }
 
@@ -195,4 +195,20 @@ main img {
 #totalCount {
   align-self: center;
   margin: 0;
+}
+main a.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background-color: var(--light-blue);
+  color: var(--white);
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: ease-in-out, 0.3s;
+}
+
+main a.btn:hover {
+  background-color: var(--blue);
+  color: var(--white);
+  cursor: pointer;
 }
