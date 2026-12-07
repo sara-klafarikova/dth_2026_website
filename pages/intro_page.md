@@ -3,5 +3,5 @@
 <h2>Klára Šafaříková</h2>
 <h3>Welcome to my final portfolio for this course!</h3>
 <p>The following buttons will take you my essays on various topics connected to digital technologies and digital society.</p>
-<a class="btn" href="page_one">Open Source: About and Advantages</a>
-<b>Each text has its own source list of materials that I worked with. Happy reading!</b>
+<a class="btn" href="./index.html?page=page_one">Open Source: About and Advantages</a>
+<p><b>Each text has its own source list of materials that I worked with. Happy reading!</p></b>
